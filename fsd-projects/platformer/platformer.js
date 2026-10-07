@@ -27,20 +27,23 @@ $(function () {
     //////////////////////////////////
 
     // TODO 1 - Enable the Grid
-    // toggleGrid();
-
-
+    toggleGrid();
     // TODO 2 - Create Platforms
-
-
-
-
+    createPlatform(200, 670, 200, 30, "red")
+    createPlatform(500, 600, 200, 30, "red")
+    createPlatform(700, 500, 700, 30, "red")
+    createPlatform(700, 270, 700, 30, "red")
+    createPlatform(200, 470, 200, 30, "red")
+    createPlatform(450, 400, 150, 30, "red")
+    createPlatform(0, 270, 400, 30, "red")
     // TODO 3 - Create Collectables
-
-
-
-    
+    createCollectable("diamond", 1200, 400,)
+    createCollectable("diamond", 300, 400,)
+    createCollectable("diamond", 1200, 190,)
     // TODO 4 - Create Cannons
+    createCannon("right", 280, 1500)
+    createCannon("top", 370, 1500)
+    createCannon("left", 380, 1500)
 
 
     
